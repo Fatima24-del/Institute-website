@@ -1,0 +1,627 @@
+/* ==========================
+   EduTech Institute Website
+   Professional CSS Design
+========================== */
+
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+
+body{
+
+    background:#f4f8ff;
+    color:#222;
+    line-height:1.6;
+
+}
+
+
+/* Header */
+
+header{
+
+    width:100%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 8%;
+
+    background:#0b3d91;
+    color:white;
+
+    position:sticky;
+    top:0;
+    z-index:1000;
+
+}
+
+
+.logo h2{
+
+    font-size:25px;
+
+}
+
+
+nav{
+
+    display:flex;
+    gap:25px;
+
+}
+
+
+nav a{
+
+    color:white;
+    text-decoration:none;
+    font-size:17px;
+    transition:.3s;
+
+}
+
+
+nav a:hover{
+
+    color:#ffd700;
+
+}
+
+
+
+/* Buttons */
+
+
+.apply,
+.btn,
+button{
+
+    background:#ff9800;
+    color:white;
+
+    padding:12px 25px;
+
+    border-radius:30px;
+
+    text-decoration:none;
+
+    border:none;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+
+
+.apply:hover,
+.btn:hover,
+button:hover{
+
+    background:#e65100;
+
+    transform:scale(1.05);
+
+}
+
+
+
+
+/* Hero Section */
+
+
+.hero{
+
+
+    min-height:85vh;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-around;
+
+    padding:50px 8%;
+
+    gap:40px;
+
+
+}
+
+
+.hero-content{
+
+    max-width:600px;
+
+    animation:slideLeft 1s;
+
+}
+
+
+
+.hero-content h1{
+
+    font-size:45px;
+
+    color:#0b3d91;
+
+}
+
+
+.hero-content h2{
+
+    color:#ff9800;
+
+    margin:15px 0;
+
+}
+
+
+.hero-content p{
+
+    font-size:18px;
+
+    margin-bottom:25px;
+
+}
+
+
+
+.hero-img img{
+
+
+    width:420px;
+
+    border-radius:20px;
+
+    box-shadow:0 10px 25px gray;
+
+    animation:float 3s infinite;
+
+
+}
+
+
+
+
+
+/* Cards */
+
+
+.features,
+.course-container,
+.faculty-container{
+
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:30px;
+
+    padding:50px 8%;
+
+
+}
+
+
+
+
+.box,
+.course-card,
+.faculty-card{
+
+
+    background:white;
+
+    padding:30px;
+
+    text-align:center;
+
+    border-radius:15px;
+
+    box-shadow:0 5px 20px #ccc;
+
+    transition:.4s;
+
+
+}
+
+
+
+.box:hover,
+.course-card:hover,
+.faculty-card:hover{
+
+
+    transform:translateY(-10px);
+
+    box-shadow:0 10px 25px #999;
+
+
+}
+
+
+
+.box h3,
+.course-card h2{
+
+    color:#0b3d91;
+
+    margin-bottom:15px;
+
+}
+
+
+
+/* Page */
+
+
+.page{
+
+    padding:60px 8%;
+
+    text-align:center;
+
+}
+
+
+
+.page h1{
+
+    color:#0b3d91;
+
+    font-size:40px;
+
+    margin-bottom:40px;
+
+}
+
+
+
+/* About */
+
+
+.about{
+
+    background:white;
+
+    padding:40px;
+
+    border-radius:20px;
+
+    box-shadow:0 5px 20px #ccc;
+
+    text-align:left;
+
+}
+
+
+
+/* Course Animation */
+
+
+.course-card{
+
+    animation:zoom .8s;
+
+}
+
+
+
+
+/* Faculty */
+
+
+.faculty-container{
+
+    grid-template-columns:repeat(3,1fr);
+
+}
+
+
+
+.faculty-card h3{
+
+    color:#0b3d91;
+
+}
+
+
+
+
+/* Contact */
+
+
+.contact-box{
+
+    max-width:600px;
+
+    margin:auto;
+
+    background:white;
+
+    padding:40px;
+
+    border-radius:20px;
+
+    box-shadow:0 5px 20px #ccc;
+
+}
+
+
+
+form{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:15px;
+
+}
+
+
+
+input,
+textarea,
+select{
+
+
+    padding:15px;
+
+    border:1px solid #ccc;
+
+    border-radius:10px;
+
+    font-size:16px;
+
+
+}
+
+
+
+
+/* Footer */
+
+
+footer{
+
+    background:#0b3d91;
+
+    color:white;
+
+    text-align:center;
+
+    padding:20px;
+
+    margin-top:40px;
+
+}
+
+
+
+
+
+/* Animations */
+
+
+@keyframes slideLeft{
+
+
+from{
+
+transform:translateX(-100px);
+
+opacity:0;
+
+}
+
+
+to{
+
+transform:translateX(0);
+
+opacity:1;
+
+}
+
+}
+
+
+
+
+@keyframes float{
+
+
+0%{
+
+transform:translateY(0);
+
+}
+
+
+50%{
+
+transform:translateY(-15px);
+
+}
+
+
+100%{
+
+transform:translateY(0);
+
+}
+
+
+}
+
+
+
+@keyframes zoom{
+
+
+from{
+
+transform:scale(.8);
+
+opacity:0;
+
+}
+
+
+to{
+
+transform:scale(1);
+
+opacity:1;
+
+}
+
+
+}
+
+
+
+
+/* Mobile Responsive */
+
+
+@media(max-width:900px){
+
+
+
+header{
+
+    flex-direction:column;
+
+    gap:20px;
+
+}
+
+
+
+nav{
+
+    flex-wrap:wrap;
+
+    justify-content:center;
+
+}
+
+
+
+.hero{
+
+    flex-direction:column;
+
+    text-align:center;
+
+}
+
+
+
+.hero-content h1{
+
+    font-size:32px;
+
+}
+
+
+
+.hero-img img{
+
+    width:300px;
+
+}
+
+
+
+.features,
+.course-container,
+.faculty-container{
+
+
+    grid-template-columns:1fr;
+
+}
+
+
+
+.page h1{
+
+    font-size:32px;
+
+}
+
+
+.about{
+
+    text-align:center;
+
+}
+
+
+
+}
+
+
+
+
+@media(max-width:500px){
+
+
+
+.logo h2{
+
+    font-size:20px;
+
+}
+
+
+nav{
+
+    gap:12px;
+
+}
+
+
+nav a{
+
+    font-size:14px;
+
+}
+
+
+
+.apply{
+
+    padding:10px 18px;
+
+}
+
+
+.hero{
+
+    padding:30px 5%;
+
+}
+
+
+
+.hero-img img{
+
+    width:250px;
+
+}
+
+
+
+}
